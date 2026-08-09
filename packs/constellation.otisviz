@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "constellation",
+  "name": "Constellation",
+  "renderer": "config-v1",
+  "background": "constellation",
+  "motion": "audio-reactive",
+  "release": 1
+}

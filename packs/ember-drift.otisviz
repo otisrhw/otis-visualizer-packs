@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ember-drift",
+  "name": "Ember Drift",
+  "renderer": "config-v1",
+  "background": "ember-drift",
+  "motion": "audio-reactive",
+  "release": 1
+}

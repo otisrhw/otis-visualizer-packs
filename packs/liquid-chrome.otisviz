@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "liquid-chrome",
+  "name": "Liquid Chrome",
+  "renderer": "config-v1",
+  "background": "liquid-chrome",
+  "motion": "audio-reactive",
+  "release": 1
+}

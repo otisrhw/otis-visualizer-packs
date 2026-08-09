@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "edge-prism",
+  "name": "Edge Prism",
+  "renderer": "config-v1",
+  "background": "edge-prism",
+  "motion": "audio-reactive",
+  "release": 1
+}

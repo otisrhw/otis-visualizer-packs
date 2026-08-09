@@ -4,42 +4,42 @@
     {
       "id": "nebula-preview",
       "name": "Nebula Preview",
-      "version": 3,
-      "description": "Audio-reactive downloadable Nebula visualizer for Otis. Update test v3.",
+      "version": 4,
+      "description": "Audio-reactive Nebula with matching UI theme.",
       "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/nebula-preview.otisviz",
-      "sha256": "ddfeccd94672dde9f90e120b8e0ed54b30acef0931bd0de921f05604fd0cf7a4"
+      "sha256": "1965ba5c447936e2b9f39a7845d5e71c6024696899fee9ec7b52fbee83a65d12"
     },
     {
       "id": "edge-prism",
       "name": "Edge Prism",
-      "version": 1,
-      "description": "Animated rainbow edge glow with a dark cinematic center.",
+      "version": 2,
+      "description": "Rainbow edge glow with matching UI palette.",
       "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/edge-prism.otisviz",
-      "sha256": "21c88680704cdbccd2991afeb6e0246d6fe41a3f60a7b7a6ce75b5a9fc1c62fb"
+      "sha256": "1c9dc7de4c954b9d9e72b46f0777e7619cf61090ed9da01a673281b3a636e73d"
     },
     {
       "id": "ember-drift",
       "name": "Ember Drift",
-      "version": 1,
-      "description": "Warm reactive ember field drifting through red-orange haze.",
+      "version": 2,
+      "description": "Warm ember field with matching amber/red UI.",
       "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/ember-drift.otisviz",
-      "sha256": "ba22c7629efaa037d36f80b46c94838900661f56c757ff759d110d624e4d22ff"
+      "sha256": "48c008eadfa86df04fe131a66b0eb5774d22d1470d240e218deab9d1306601f4"
     },
     {
       "id": "liquid-chrome",
       "name": "Liquid Chrome",
-      "version": 1,
-      "description": "Silver, cyan, and violet fluid ribbons with metallic energy.",
+      "version": 2,
+      "description": "Chrome ribbons with matching silver/ice UI.",
       "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/liquid-chrome.otisviz",
-      "sha256": "5800599eddaa6bc0bab756943482c1dbd04a63237b6abadfab66dc2d015550ff"
+      "sha256": "506053ff93f640004116992b2b9bb57aab1cf9e2df3f8a2d947acb4549fbc56b"
     },
     {
       "id": "constellation",
       "name": "Constellation",
-      "version": 1,
-      "description": "Sparse reactive star network with drifting connected points.",
+      "version": 2,
+      "description": "Star network with matching cool blue/violet UI.",
       "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/constellation.otisviz",
-      "sha256": "4ec340ef05ed1eaae368cc54b1f935d6b392088f7949acd99b0052023840f360"
+      "sha256": "7b49f70d2fcde029daafa811bf8bc8e7f673f9bbba42e78fec26cff554234850"
     }
   ]
 }

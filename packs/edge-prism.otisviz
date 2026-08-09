@@ -5,5 +5,20 @@
   "renderer": "config-v1",
   "background": "edge-prism",
   "motion": "audio-reactive",
-  "release": 1
+  "release": 2,
+  "theme": {
+    "brand": "#FF36E6FF",
+    "status": "#FFFFD95A",
+    "clock": "#FFFFFFFF",
+    "online": "#FF5CFFB0",
+    "settingsIcon": "#FFFF70D0",
+    "userLabel": "#FF39E8FF",
+    "assistantLabel": "#FFFF5DBD",
+    "bodyText": "#FFFFFFFF",
+    "cardBackground": "#76100618",
+    "cardBorder": "#66FF4FA8",
+    "buttonBackground": "#C20A1833",
+    "buttonListening": "#D65A175A",
+    "buttonText": "#FFFFFFFF"
+  }
 }

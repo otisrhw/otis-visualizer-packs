@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nebula-preview",
+  "name": "Nebula Preview",
+  "renderer": "config-v1",
+  "background": "nebula",
+  "motion": "audio-reactive",
+  "release": 4,
+  "theme": {
+    "brand": "#FF56DFFF",
+    "status": "#FF9CD9FF",
+    "clock": "#FFF4F7FF",
+    "online": "#FF61F5B1",
+    "settingsIcon": "#FFC7D6FF",
+    "userLabel": "#FF56DFFF",
+    "assistantLabel": "#FFC578FF",
+    "bodyText": "#FFF3F5FF",
+    "cardBackground": "#7510182A",
+    "cardBorder": "#554E65A5",
+    "buttonBackground": "#C2192850",
+    "buttonListening": "#D7482B78",
+    "buttonText": "#FFFFFFFF"
+  }
+}

@@ -5,5 +5,20 @@
   "renderer": "config-v1",
   "background": "ember-drift",
   "motion": "audio-reactive",
-  "release": 1
+  "release": 2,
+  "theme": {
+    "brand": "#FFFFB347",
+    "status": "#FFFFD38A",
+    "clock": "#FFFFF4E8",
+    "online": "#FFFFC857",
+    "settingsIcon": "#FFFFC68A",
+    "userLabel": "#FFFFB347",
+    "assistantLabel": "#FFFF627D",
+    "bodyText": "#FFFFF3E8",
+    "cardBackground": "#781D0A0A",
+    "cardBorder": "#668F392A",
+    "buttonBackground": "#C23A1212",
+    "buttonListening": "#D66A2028",
+    "buttonText": "#FFFFFFFF"
+  }
 }

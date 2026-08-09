@@ -6,7 +6,7 @@
       "name": "Nebula Preview",
       "version": 3,
       "description": "Audio-reactive downloadable Nebula visualizer for Otis. Update test v3.",
-      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-android/feature/dashboard-shell/visualizers/packs/nebula-preview.otisviz",
+      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/nebula-preview.otisviz",
       "sha256": "ddfeccd94672dde9f90e120b8e0ed54b30acef0931bd0de921f05604fd0cf7a4"
     },
     {
@@ -14,7 +14,7 @@
       "name": "Edge Prism",
       "version": 1,
       "description": "Animated rainbow edge glow with a dark cinematic center.",
-      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-android/feature/dashboard-shell/visualizers/packs/edge-prism.otisviz",
+      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/edge-prism.otisviz",
       "sha256": "21c88680704cdbccd2991afeb6e0246d6fe41a3f60a7b7a6ce75b5a9fc1c62fb"
     },
     {
@@ -22,7 +22,7 @@
       "name": "Ember Drift",
       "version": 1,
       "description": "Warm reactive ember field drifting through red-orange haze.",
-      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-android/feature/dashboard-shell/visualizers/packs/ember-drift.otisviz",
+      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/ember-drift.otisviz",
       "sha256": "ba22c7629efaa037d36f80b46c94838900661f56c757ff759d110d624e4d22ff"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Liquid Chrome",
       "version": 1,
       "description": "Silver, cyan, and violet fluid ribbons with metallic energy.",
-      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-android/feature/dashboard-shell/visualizers/packs/liquid-chrome.otisviz",
+      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/liquid-chrome.otisviz",
       "sha256": "5800599eddaa6bc0bab756943482c1dbd04a63237b6abadfab66dc2d015550ff"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Constellation",
       "version": 1,
       "description": "Sparse reactive star network with drifting connected points.",
-      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-android/feature/dashboard-shell/visualizers/packs/constellation.otisviz",
+      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/constellation.otisviz",
       "sha256": "4ec340ef05ed1eaae368cc54b1f935d6b392088f7949acd99b0052023840f360"
     }
   ]

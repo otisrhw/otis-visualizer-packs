@@ -40,6 +40,14 @@
       "description": "Star network with matching cool blue/violet UI.",
       "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/constellation.otisviz",
       "sha256": "7b49f70d2fcde029daafa811bf8bc8e7f673f9bbba42e78fec26cff554234850"
+    },
+    {
+      "id": "aurora-borealis",
+      "name": "Aurora Borealis",
+      "version": 1,
+      "description": "Audio-reactive night-sky aurora with teal, blue, and violet curtains, stars, and a dark mountain horizon.",
+      "downloadUrl": "https://raw.githubusercontent.com/otisrhw/otis-visualizer-packs/main/packs/aurora-borealis.otisviz",
+      "sha256": "b5a8b7cb0e0988e5147df0ec18dc7c90adf12b1200c87c5655ab54208a7d97b1"
     }
   ]
 }

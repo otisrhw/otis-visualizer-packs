@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora-borealis",
+  "name": "Aurora Borealis",
+  "renderer": "config-v1",
+  "background": "aurora-borealis",
+  "motion": "audio-reactive",
+  "theme": {
+    "brand": "#FF7B8CFF",
+    "status": "#FF48E6E0",
+    "clock": "#FFF2F4FF",
+    "online": "#FF54F5D2",
+    "settingsIcon": "#FFC9B7FF",
+    "userLabel": "#FF42DFF5",
+    "assistantLabel": "#FFB17CFF",
+    "bodyText": "#FFF4F4FF",
+    "cardBackground": "#8210192F",
+    "cardBorder": "#665B70C9",
+    "buttonBackground": "#B81A2549",
+    "buttonListening": "#C03C2670",
+    "buttonText": "#FFFFFFFF"
+  }
+}
